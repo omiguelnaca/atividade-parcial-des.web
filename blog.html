@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Ninja Store</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .blog-post {
+            border: 1px solid #ddd;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+        .post-meta {
+            font-size: 0.9em;
+            color: #777;
+        }
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            max-width: 100%;
+            background: #000;
+            margin: 20px 0;
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        .blog-post ul {
+            margin-top: 10px;
+            padding-left: 20px;
+        }
+        .blog-post li {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="home.html" class="logo-link">
+                <img src="imagens/logoNinja.png" alt="Logo Ninja Store" class="logo">
+                <span class="logo-text">Ninja Store</span>
+            </a>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="servicos.html">Produtos</a></li>
+                <li><a href="galeria.html">Encomendas</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Blog e Notícias</h2>
+            
+            <article class="blog-post">
+                <h3>Lançamento do Novo Tênis "FlySpeed Pro"</h3>
+                <p class="post-meta">Publicado em 29 de setembro de 2025</p>
+                <p>Conheça o novo modelo que promete revolucionar o mercado de corridas, com tecnologia de amortecimento avançada.</p>
+            </article>
+
+            <div class="video-container">
+                <iframe 
+                    width="560" 
+                    height="315" 
+                    src="https://www.youtube.com/embed/19AYoJe4ZAA" 
+                    title="YouTube video player" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <article class="blog-post" style="background-color: #f0f8ff;">
+                <h3>Dicas para Escolher o Tênis Ideal</h3>
+                <p class="post-meta">Publicado em 18 de setembro de 2025</p>
+                <p>Escolher o tênis certo pode fazer toda a diferença na sua performance e conforto. Veja algumas dicas essenciais:</p>
+                <ul>
+                    <li><strong>Defina o uso principal:</strong> corrida, caminhada, academia, casual ou esporte específico.</li>
+                    <li><strong>Conforto em primeiro lugar:</strong> experimente e verifique se o calçado se ajusta bem ao seu pé, sem apertar ou sobrar espaço.</li>
+                    <li><strong>Amortecimento:</strong> importante para quem pratica corrida ou passa muito tempo em pé.</li>
+                    <li><strong>Tipo de solo:</strong> escolha solados específicos para asfalto, trilha, quadra ou uso diário.</li>
+                    <li><strong>Respirabilidade:</strong> materiais leves e com ventilação ajudam a evitar desconforto e suor excessivo.</li>
+                    <li><strong>Durabilidade:</strong> analise a qualidade dos materiais, costuras e solado.</li>
+                </ul>
+                <p>Lembre-se: cada pé é único. Sempre que possível, teste o calçado antes de comprar e considere consultar um especialista para indicar o melhor modelo para você.</p>
+            </article>
+
+        </section>
+    </main>
+    <footer>
+        <p>Ninja Store &copy; 2025 - Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

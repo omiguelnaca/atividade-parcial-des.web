@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encomendas - Ninja Store</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+        .gallery-item {
+            border: 1px solid #ddd;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;
+        }
+        .gallery-item figcaption {
+            margin-top: 10px;
+            margin-bottom: 15px;
+            color: #555;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="home.html" class="logo-link">
+                <img src="imagens/logoNinja.png" alt="Logo Ninja Store" class="logo">
+                <span class="logo-text">Ninja Store</span>
+            </a>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="servicos.html">Produtos</a></li>
+                <li><a href="galeria.html">Encomendas</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Modelos para Encomenda</h2>
+            <div class="gallery-grid">
+                <figure class="gallery-item">
+                    <img src="imagens/tenisEncomenda1.png" alt="Tênis para encomenda 1">
+                    <figcaption>Modelo exclusivo para encomenda.</figcaption>
+                    <button>Adicionar</button>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="imagens/tenisEncomenda2.png" alt="Tênis para encomenda 2">
+                    <figcaption>Estilo personalizado sob pedido.</figcaption>
+                    <button>Adicionar</button>
+                </figure>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Ninja Store &copy; 2025 - Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

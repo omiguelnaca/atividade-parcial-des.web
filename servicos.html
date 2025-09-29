@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - Ninja Store</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .product-list {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        .product-item {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid #ddd;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .price {
+            font-weight: bold;
+            font-size: 1.2em;
+            color: #007bff;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="home.html" class="logo-link">
+                <img src="imagens/logoNinja.png" alt="Logo Ninja Store" class="logo">
+                <span class="logo-text">Ninja Store</span>
+            </a>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="servicos.html">Produtos</a></li>
+                <li><a href="galeria.html">Encomendas</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Nossos Produtos</h2>
+            <div class="product-list">
+                <article class="product-item">
+                    <h3>Tênis de Caminhada</h3>
+                    <img src="imagens/tenisCaminhada.png" alt="Tênis para caminhada">
+                    <p>Máximo conforto para suas caminhadas.</p>
+                    <p class="price">R$ 189,90</p>
+                    <button>Comprar</button>
+                </article>
+                <article class="product-item">
+                    <h3>Tênis de Basquete</h3>
+                    <img src="imagens/tenisBasquete.png" alt="Tênis para basquete">
+                    <p>Aderência e suporte para a quadra.</p>
+                    <p class="price">R$ 249,90</p>
+                    <button>Comprar</button>
+                </article>
+                <article class="product-item">
+                    <h3>Sapatilha de Dança</h3>
+                    <img src="imagens/tenisDanca.png" alt="Sapatilha para dança">
+                    <p>Flexibilidade para seus movimentos.</p>
+                    <p class="price">R$ 129,90</p>
+                    <button>Comprar</button>
+                </article>
+                <article class="product-item">
+                    <h3>Tênis Padrão</h3>
+                    <img src="imagens/tenisPadrao.png" alt="Tênis casual">
+                    <p>Um clássico versátil para o dia a dia.</p>
+                    <p class="price">R$ 99,90</p>
+                    <button>Comprar</button>
+                </article>
+                <article class="product-item">
+                    <h3>Tênis Esportivo</h3>
+                    <img src="imagens/tenisEsport.png" alt="Tênis de corrida">
+                    <p>Performance e tecnologia para atletas.</p>
+                    <p class="price">R$ 159,90</p>
+                    <button>Comprar</button>
+                </article>
+                <article class="product-item">
+                    <h3>Edição Especial Azul</h3>
+                    <img src="imagens/tenisAzul.png" alt="Tênis azul especial">
+                    <p>Um modelo exclusivo com design arrojado.</p>
+                    <p class="price">R$ 219,90</p>
+                    <button>Comprar</button>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Ninja Store &copy; 2025 - Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

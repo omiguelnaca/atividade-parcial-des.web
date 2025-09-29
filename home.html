@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Ninja Store</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .banner {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('imagens/testeFundo.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="home.html" class="logo-link">
+                <img src="imagens/logoNinja.png" alt="Logo Ninja Store" class="logo">
+                <span class="logo-text">Ninja Store</span>
+            </a>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="servicos.html">Produtos</a></li>
+                <li><a href="galeria.html">Encomendas</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="banner">
+            <h2>Seu destino para artigos esportivos!</h2>
+            <p>Conheça nossa seleção de produtos de alta qualidade.</p>
+        </section>
+        <section>
+            <h2>Produtos em Destaque</h2>
+            <div style="display: flex; gap: 20px;">
+                <article style="flex: 1; text-align: center; border: 1px solid #ddd; padding: 15px; border-radius: 5px;">
+                    <h3>Tênis Padrão</h3>
+                    <img src="imagens/tenisPadrao.png" alt="Tênis de cor azul e branca">
+                    <p>R$ 99,90</p>
+                    <button>Comprar</button>
+                </article>
+                <article style="flex: 1; text-align: center; border: 1px solid #ddd; padding: 15px; border-radius: 5px;">
+                    <h3>Tênis Esportivo</h3>
+                    <img src="imagens/tenisEsport.png" alt="Tênis esportivo para corrida">
+                    <p>R$ 159,90</p>
+                    <button>Comprar</button>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Ninja Store &copy; 2025 - Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
